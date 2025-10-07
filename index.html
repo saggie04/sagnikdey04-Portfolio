@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Sagnik Dey | Portfolio</title>
+    <meta name="description" content="Personal 3D portfolio of Sagnik Dey - Computer Science Engineer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@300;400;600;800&family=IBM+Plex+Sans:wght@300;400;600;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+    <canvas id="bg-parallax" aria-hidden="true"></canvas>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary">
+            <a class="logo" href="index.html" aria-label="Go to home">SD</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="primary-menu" class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero container" aria-label="Introduction">
+            <div class="hero__content" data-reveal>
+                <h1 class="hero__title">Hi, I’m <span class="grad">Sagnik Dey</span>.</h1>
+                <p class="hero__subtitle">Welcome to my personal website.</p>
+                <div class="hero__actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#about" class="btn btn-ghost">About Me</a>
+                </div>
+            </div>
+            <div class="hero__visual" data-tilt data-reveal>
+                <div class="card3d">
+                    <div class="card3d__glow"></div>
+                    <img src="images/pro.jpg" alt="Profile of Sagnik Dey" class="card3d__img" />
+                </div>
+                <div class="floaters" aria-hidden="true">
+                    <span class="floater f1"></span>
+                    <span class="floater f2"></span>
+                    <span class="floater f3"></span>
+                    <span class="floater f4"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features container" aria-label="Highlights">
+            <div class="feature" data-reveal>
+                <h3>TECH-ENTHUSIAST</h3>
+                <p>I am a Tech enthusiast and you can see my projects here.</p>
+            </div>
+            <div class="feature" data-reveal>
+                <h3>Learn with me</h3>
+                <p>I have a good knowledge on Core concepts of engineering with development.</p>
+            </div>
+            <div class="feature" data-reveal>
+                <h3>Welcome to my website</h3>
+                <p>I hope you're having a good day!.</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section container" aria-labelledby="about-title">
+            <h1 id="about-title" class="grad">About</h1>
+            <div class="about-grid">
+                <div class="about-text" data-reveal>
+                    <p>I’m Sagnik Dey, a Computer Science Engineering student focused on Data Structures & Algorithms and problem solving. I enjoy tackling challenging algorithmic problems, writing clean solutions, and analyzing time/space complexity.</p>
+                    <p>My interests include competitive programming, core CS fundamentals (OS, DBMS, Networks), and applying DSA to build reliable, efficient systems.</p>
+                    <ul class="about-list">
+                        <li>Location: India</li>
+                        <li>Phone: <a href="tel:+916295127353">+91-6295127353</a></li>
+                        <li>Email: <a href="mailto:sagnikdey04@gmail.com">sagnikdey04@gmail.com</a></li>
+                        <li>GitHub: <a href="https://github.com/saggie04" target="_blank" rel="noopener">@saggie04</a></li>
+                        <li>Instagram: <a href="https://www.instagram.com/sagnikdey004?igsh=dno1aW5uajF5YTk3" target="_blank" rel="noopener">@sagnikdey004</a></li>
+                    </ul>
+                </div>
+                <div class="about-media" data-reveal data-tilt>
+                    <img src="images/profile.jpg" alt="Portrait of Sagnik Dey" class="tilt-img" loading="lazy">
+                </div>
+            </div>
+            <section class="section" aria-labelledby="education-title">
+                <h2 id="education-title">Education</h2>
+                <div class="edu-grid">
+                    <div class="edu-card" data-reveal>
+                        <h3>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:-3px; margin-right:6px">
+                                <path d="M12 3L2 8l10 5 10-5-10-5Z" stroke="currentColor" stroke-opacity=".6" stroke-width="1.5"/>
+                                <path d="M4 12v4c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-4" stroke="currentColor" stroke-opacity=".6" stroke-width="1.5"/>
+                            </svg>
+                            School
+                        </h3>
+                        <p>Jermels Academy, Siliguri, West Bengal</p>
+                    </div>
+                    <div class="edu-card" data-reveal>
+                        <h3>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:-3px; margin-right:6px">
+                                <path d="M3 21V9l9-6 9 6v12" stroke="currentColor" stroke-opacity=".6" stroke-width="1.5"/>
+                                <path d="M9 21v-6h6v6" stroke="currentColor" stroke-opacity=".6" stroke-width="1.5"/>
+                            </svg>
+                            College
+                        </h3>
+                        <p>Techno Main Salt Lake, Sector V, Kolkata, West Bengal</p>
+                    </div>
+                    <div class="edu-card" data-reveal>
+                        <h3>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align:-3px; margin-right:6px">
+                                <path d="M6 8h12M6 12h12M6 16h8" stroke="currentColor" stroke-opacity=".6" stroke-width="1.5"/>
+                            </svg>
+                            Degree
+                        </h3>
+                        <p>Computer Science Engineering (B.Tech) • 2023–2027</p>
+                    </div>
+                </div>
+            </section>
+            <section class="section" aria-labelledby="hobbies-title">
+                <h2 id="hobbies-title">Hobbies</h2>
+                <div class="hobbies-grid">
+                    <figure class="hobby-card" data-reveal>
+                        <img src="images/gym.jpg" alt="Gym hobby" class="tilt-img" loading="lazy">
+                        <figcaption>Gym</figcaption>
+                    </figure>
+                    <figure class="hobby-card" data-reveal>
+                        <img src="images/bike.jpg" alt="Bike riding hobby" class="tilt-img" loading="lazy">
+                        <figcaption>Bike Riding</figcaption>
+                    </figure>
+                    <figure class="hobby-card" data-reveal>
+                        <img src="images/mountain.jpg" alt="Travelling in mountains" class="tilt-img" loading="lazy">
+                        <figcaption>Travelling in Mountains</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section" aria-labelledby="skills-title">
+            <h2 id="skills-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-reveal>
+                    <h3>DSA</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>Linux</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>Java</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>C</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>C++</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>MySQL</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>Networks</h3>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <h3>Web Dev</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-hero container" aria-labelledby="projects-title">
+            <h1 id="projects-title" class="grad">Projects</h1>
+            <p data-reveal>Selected work emphasizing algorithms, efficiency, and clear problem solving.</p>
+        </section>
+        <section class="projects-grid container" aria-label="Project list">
+            <article class="project-card" data-reveal data-tilt>
+                <div class="project-body">
+                    <h3>TEJAS AGRI SEEDS</h3>
+                    <p>TEJAS AGRI SEEDS is a seeds company showcasing quality agricultural seeds and product information with a clear, fast catalog for farmers and distributors.</p>
+                    <div class="actions">
+                        <a href="https://tejasagriseeds.vercel.app" class="btn btn-primary magnetic" target="_blank" rel="noopener">View Project</a>
+                    </div>
+                </div>
+            </article>
+            <article class="project-card" data-reveal data-tilt>
+                <div class="project-body">
+                    <h3>Personal Portfilio Website</h3>
+                    <p>This website itself is one of my projects.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact container" aria-labelledby="contact-title">
+            <h1 id="contact-title" class="grad">Contact</h1>
+            <div class="glass-card" data-reveal data-tilt>
+                <div class="contact-info">
+                    <p>I’m not using a contact form. Please reach me via email, phone, or socials below.</p>
+                    <div class="form-actions">
+                        <a href="mailto:sagnikdey04@gmail.com" class="btn btn-primary" id="copyEmail" data-copy="sagnikdey04@gmail.com">Email Me</a>
+                        <a href="tel:+916295127353" class="btn btn-ghost" id="copyPhone" data-copy="+91-6295127353">Call: +91-6295127353</a>
+                        <a href="assets/resume.pdf" class="btn btn-ghost" download>Download CV</a>
+                    </div>
+                </div>
+                <div class="socials">
+                    <a class="social" href="https://github.com/saggie04" aria-label="GitHub" title="GitHub">
+                        <span class="icon rotate3d">GH</span>
+                    </a>
+                    <a class="social" href="https://www.instagram.com/sagnikdey004?igsh=dno1aW5uajF5YTk3" aria-label="Instagram" title="Instagram">
+                        <span class="icon rotate3d">IG</span>
+                    </a>
+                    <a class="social" href="mailto:sagnikdey04@gmail.com" aria-label="Email" title="Email">
+                        <span class="icon rotate3d">@</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container"></div>
+    </footer>
+    <button id="backToTop" aria-label="Back to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
